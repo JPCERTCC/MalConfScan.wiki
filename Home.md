@@ -34,6 +34,6 @@
 
 ## Manual
 ### [1. Home](Home)
-### [2. Hot to Install](how-to-install)
+### [2. How to Install](how-to-install)
 ### [3. How to Use](how-to-use)
 ### [4. with Cuckoo Sandbox](with-Cuckoo-Sandbox)
