@@ -35,7 +35,7 @@
 3. Copy MalConfScan to Volatility Plug-in folder
   ```shell
   $ cd MalConfScan
-  $ cp -R malconfscan.py utils yara [Extract Volatility Folder]/volatility/plugin/malware
+  $ cp -R malconfscan.py utils yara [Extract Volatility Folder]/volatility/plugins/malware
   ```
 
   For Volatility on Linux, please refer to the [Volatility wiki](https://github.com/volatilityfoundation/volatility/wiki/Installation#installing-volatility).
